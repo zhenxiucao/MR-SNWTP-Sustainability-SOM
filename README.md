@@ -17,6 +17,7 @@ Nine single-band GeoTIFF files are required:
 | 2010 | `wyeri10.tif` | `wyls10.tif` | `wygdp10.tif` |
 | 2015 | `wyeri15.tif` | `wyls15.tif` | `wygdp15.tif` |
 | 2020 | `wyeri20.tif` | `wyls20.tif` | `wygdp20.tif` |
+
 Place the nine input GeoTIFF files in the data/input/ directory relative to the repository root.
 
 ## Run
