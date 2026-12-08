@@ -7,7 +7,6 @@ Separate SOM models are developed for 2010, 2015, and 2020 using 1-km spatial da
 
 ## Requirements
 R and the following packages:
-
 install.packages(c("terra", "kohonen", "cluster"))
 
 ## Input data
@@ -18,12 +17,12 @@ Nine single-band GeoTIFF files are required:
 | 2010 | `wyeri10.tif` | `wyls10.tif` | `wygdp10.tif` |
 | 2015 | `wyeri15.tif` | `wyls15.tif` | `wygdp15.tif` |
 | 2020 | `wyeri20.tif` | `wyls20.tif` | `wygdp20.tif` |
-
+Place the nine input GeoTIFF files in the data/input/ directory relative to the repository root.
 
 ## Run
 
 Set the working directory to the repository root and run:
-source("SOM_classification.R")
+source("SOM_Yearwise_1km.R")
 
 
 ## Outputs
