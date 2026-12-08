@@ -7,6 +7,7 @@ Separate SOM models are developed for 2010, 2015, and 2020 using 1-km spatial da
 
 ## Requirements
 R and the following packages:
+
 install.packages(c("terra", "kohonen", "cluster"))
 
 ## Input data
